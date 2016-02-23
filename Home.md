@@ -10,7 +10,7 @@ Any component based on the `Outfit` abstract class can be an outfit.  `StandardO
 
 ### Accessory
 
-Accessories are components that are 'attached' to mount points.  (What exactly attached means depends on the accessory and mount method)  An accessory can be a physical item such as a hat, glasses, weapon, etc.  Or it can be purely functional such as a perception system.  Mount points are usually part of a body, but they can be owned by anything.  The accessory may define its own mount process, or it may use one or more mounters to allow it to mount to differnt locations in different ways.  (E.g. A mounter to attach to the right hand, a mounter to attach to the upper back, and mounters to animate back and forth between the two.)
+Accessories are components that are 'attached' to mount points.  (What exactly attached means depends on the accessory and mount method)  An accessory can be a physical item such as a hat, glasses, weapon, etc.  Or it can be purely functional such as a perception system.  Mount points are usually part of an outfit, but they can be owned by anything.  The accessory may define its own mount process, or it may use one or more mounters to allow it to mount to differnt locations in different ways.  (E.g. A mounter to attach to the right hand, a mounter to attach to the upper back, and mounters to animate back and forth between the two.)
 
 Any component based on the `Accessory` abstract class can be an accessory.  `SimpleAccessory` has a built in mounter that will immediately attach to a single location with optional position and rotation offsets.  `StandardAccessory` can support an arbitrary number of mounters of any type, include custom mounters.
 
